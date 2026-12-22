@@ -68,21 +68,21 @@ local function Notify(title, text, dur)
     end)
 end
 
-local function FireCombat(...)
+local function FireCombat(.)
     if CombatRemote and CombatRemote:IsA("RemoteEvent") then
-        pcall(function() CombatRemote:FireServer(...) end)
+        pcall(function() CombatRemote:FireServer() end)
     end
 end
 
-local function FireAction(...)
+local function FireAction()
     if ActionRemote and ActionRemote:IsA("RemoteEvent") then
-        pcall(function() ActionRemote:FireServer(...) end)
+        pcall(function() ActionRemote:FireServer() end)
     end
 end
 
-local function FireEquip(...)
+local function FireEquip()
     if EquippingRemote and EquippingRemote:IsA("RemoteEvent") then
-        pcall(function() EquippingRemote:FireServer(...) end)
+        pcall(function() EquippingRemote:FireServer() end)
     end
 end
 
